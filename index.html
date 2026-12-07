@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>stray — One World. Never Reset.</title>
+  <meta name="description" content="stray is one Minecraft world for Java and Education Edition. Lifesteal, an army of a hundred, and a map that has never been reset.">
+  <meta property="og:title" content="stray — One World. Never Reset.">
+  <meta property="og:description" content="One Minecraft world for Java and Education. Lifesteal, an army of a hundred, and a map that has never been reset.">
+  <meta name="theme-color" content="#e2e2df">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23fc5000'/%3E%3Ccircle cx='10' cy='10' r='4' fill='%23524ae9'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%23524ae9'/%3E%3Ccircle cx='10' cy='22' r='2.5' fill='%23524ae9'/%3E%3Ccircle cx='22' cy='22' r='4.5' fill='%23524ae9'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Sans:opsz,wght@9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="stray, back to top">
+      <svg class="nav__mark" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="7" fill="#fc5000"/><circle cx="8" cy="8" r="3.2" fill="#524ae9"/><circle cx="16.5" cy="8" r="2.2" fill="#524ae9"/><circle cx="8" cy="16.5" r="1.8" fill="#524ae9"/><circle cx="16.5" cy="16.5" r="3.6" fill="#524ae9"/></svg>
+      <span class="nav__word">STRAY</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#map">Tour</a><i></i><a href="#world">World</a><i></i><a href="#join">Join</a><i></i><a href="#rules">Rules</a>
+    </nav>
+    <span class="nav__status"><span class="dot" data-dot></span><span data-status-short>Checking…</span></span>
+    <button class="btn btn--orange" data-copy="stray.ddns.net:4449">Copy address</button>
+  </header>
+
+  <main id="main">
+    <!-- 1. Shaped halftone poster -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <canvas class="hero__dots" id="heroDots" aria-hidden="true"></canvas>
+      <h1 class="hero__title" id="heroTitle"><span>One World.</span><span>Never Reset.</span></h1>
+      <div class="hero__pocket" id="heroPocket">
+        <p>Java and Education players share one map. Lifesteal fights, an army of a hundred, and one rule: no cheats.</p>
+        <div class="hero__actions">
+          <button class="btn btn--orange btn--lg" data-copy="stray.ddns.net:4449">stray.ddns.net:4449</button>
+          <a class="btn btn--dots btn--lg" href="#join">Education join code</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Proof strip -->
+    <section class="proof" aria-label="Live server status">
+      <h2 class="h-section reveal">Open Right Now.<br>Or Back In A Minute.</h2>
+      <div class="proof__row">
+        <div class="pcard reveal"><span>Status</span><b data-status>…</b></div>
+        <div class="pcard reveal"><span>Players online</span><b><span data-players>–</span><small> / <span data-max>–</span></small></b></div>
+        <div class="pcard reveal"><span>Version</span><b>Any</b></div>
+        <div class="pcard reveal"><span>Times reset</span><b>0</b></div>
+      </div>
+      <p class="proof__names reveal" data-names>Asking the server who's in…</p>
+    </section>
+
+    <!-- 3. The tour: a scroll-driven voxel island, printed as halftone (world3d.js) -->
+    <section class="map" id="map" aria-labelledby="mapTitle">
+      <h2 class="h-section reveal" id="mapTitle">Take The Tour.<br>Scroll Slowly.</h2>
+      <div class="map__track">
+        <div class="map__stage">
+          <div class="map__frame">
+            <canvas class="map__gl" aria-hidden="true"></canvas>
+            <div class="map__marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <ul class="map__hud mono" aria-hidden="true">
+              <li>CAM <b data-hx>0</b> <b data-hy>0</b> <b data-hz>0</b></li>
+              <li>BOTS <b data-hb>000</b>/100</li>
+              <li class="map__hud--wide">DRAW <b data-hd>0</b>/FRAME</li>
+            </ul>
+            <div class="map__vig" aria-hidden="true"></div>
+            <ol class="map__rail" aria-hidden="true"><li class="is-on">01</li><li>02</li><li>03</li><li>04</li></ol>
+            <div class="map__chapters">
+              <article class="mch is-on">
+                <span class="mch__n">01 · The Map</span>
+                <h3 class="h-card">Nothing Here Gets Wiped.</h3>
+                <p>One island that only grows. Every cabin, every tree you cut, every crater from a fight stays where it happened.</p>
+              </article>
+              <article class="mch">
+                <span class="mch__n">02 · Lifesteal</span>
+                <h3 class="h-card">A Kill Moves A Heart.</h3>
+                <p>Win the fight and their heart flies to you. Hit zero and you're out.</p>
+                <div class="mch__stat"><span>You <b class="hp">♥ <span data-hp>10</span></b></span><span>Them <b class="hp">♥ <span data-hp2>1</span></b></span></div>
+              </article>
+              <article class="mch">
+                <span class="mch__n">03 · The Army</span>
+                <h3 class="h-card">Then Bring A Hundred.</h3>
+                <p>One command raises bots that follow you and attack whatever you look at.</p>
+                <div class="mch__stat"><span><b data-bots>0</b> / 100 bots</span><code>/function army:spawn_n</code></div>
+              </article>
+              <article class="mch">
+                <span class="mch__n">04 · Always On</span>
+                <h3 class="h-card">The Sun Sets. The World Stays.</h3>
+                <p>When the owner logs off, the server takes over within a minute. Same map, same hearts, tomorrow.</p>
+                <div class="mch__stat"><span>Times reset <b>0</b></span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Manifesto + mechanisms -->
+    <section class="world halftone-bg" id="world">
+      <h2 class="h-manifesto reveal">Fight For Hearts.<br>Keep The World.</h2>
+
+      <div class="pair">
+        <article class="fcard reveal">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 36 36"><g fill="#f7f6f2"><circle cx="11" cy="11" r="3"/><circle cx="18" cy="13" r="2"/><circle cx="25" cy="11" r="3"/><circle cx="8" cy="17" r="2"/><circle cx="28" cy="17" r="2"/><circle cx="12" cy="22" r="2.4"/><circle cx="24" cy="22" r="2.4"/><circle cx="18" cy="27" r="3"/><circle cx="18" cy="19" r="2.4"/></g></svg></span>
+          <div>
+            <h3 class="h-card">Every Kill Takes A Heart. Every Death Costs One.</h3>
+            <p>Beat a player and one of their hearts becomes yours. Run out and you're out. Withdraw a heart into an item to hand it to a friend, or craft one back when you're low. Respawn is instant, so fights keep moving.</p>
+          </div>
+        </article>
+        <figure class="art art--orange reveal" aria-hidden="true">
+          <svg id="artHeart"></svg>
+          <div class="fuse" id="fuse">
+            <canvas class="fuse__fx"></canvas>
+            <div class="fuse__bar"><span class="fuse__heart">♥</span><b class="fuse__t"><span class="fuse__n"><i>9</i></span>s</b><span>left on your last heart</span></div>
+          </div>
+        </figure>
+      </div>
+
+      <div class="pair pair--flip">
+        <figure class="art art--violet reveal" aria-hidden="true"><svg id="artArmy"></svg></figure>
+        <article class="fcard reveal">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 36 36"><g fill="#f7f6f2"><circle cx="9" cy="9" r="2.6"/><circle cx="18" cy="9" r="2.6"/><circle cx="27" cy="9" r="2.6"/><circle cx="9" cy="18" r="2.6"/><circle cx="18" cy="18" r="2.6"/><circle cx="27" cy="18" r="2.6"/><circle cx="9" cy="27" r="2.6"/><circle cx="18" cy="27" r="2.6"/><circle cx="27" cy="27" r="2.6"/></g></svg></span>
+          <div>
+            <h3 class="h-card">A Hundred Bots. One Command. No Mercy.</h3>
+            <p>Raise up to a hundred fighters that follow you, wear your armour and attack whatever you look at. Turn the whole army on yourself if you're feeling brave.</p>
+            <code class="cmd">/function army:spawn_n {count:30}</code>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Category narrative -->
+    <section class="cats halftone-bg" aria-labelledby="catsTitle">
+      <h2 class="h-section reveal" id="catsTitle">Built So It Just Keeps Going.</h2>
+      <div class="cats__grid">
+        <div class="cats__list" role="tablist" aria-label="How stray works">
+          <button class="cat is-on" role="tab" aria-selected="true" data-cat="0"><span class="cat__t">Java + Education</span><span class="cat__d">Two editions in the same place at the same time. Java players paste an address, Education players tap four pictures.</span></button>
+          <button class="cat" role="tab" aria-selected="false" data-cat="1"><span class="cat__t">One World</span><span class="cat__d">The owner hosts it. When they close the game, the server takes over within a minute.</span></button>
+          <button class="cat" role="tab" aria-selected="false" data-cat="2"><span class="cat__t">Ranks</span><span class="cat__d">Staff wear their title in chat, in the tab list and over their heads.</span></button>
+          <button class="cat" role="tab" aria-selected="false" data-cat="3"><span class="cat__t">No Lag</span><span class="cat__d">Performance mods keep it smooth, even in a hundred-bot brawl.</span></button>
+        </div>
+        <div class="story" role="tabpanel" aria-live="polite">
+          <p class="story__text" id="storyText"></p>
+          <div class="story__marks mono" id="storyMarks"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Join -->
+    <section class="join halftone-bg" id="join" aria-labelledby="joinTitle">
+      <h2 class="h-section reveal" id="joinTitle">Two Ways In.<br>Both Take Ten Seconds.</h2>
+      <div class="join__grid">
+        <article class="jcard reveal">
+          <div class="jcard__top"><span class="chip">Java Edition</span><span class="muted">Any version · Fabric mods welcome</span></div>
+          <button class="addr" data-copy="stray.ddns.net:4449" aria-label="Copy the address stray.ddns.net:4449">
+            <span>stray.ddns.net</span><span class="addr__port">:4449</span>
+          </button>
+          <ol class="steps"><li>Multiplayer</li><li>Add Server</li><li>Paste, join</li></ol>
+        </article>
+        <article class="ecard reveal" aria-labelledby="eduTitle">
+          <div class="jcard__top"><span class="chip chip--light">Education Edition</span><span data-edu-at>Live</span></div>
+          <h3 class="h-card" id="eduTitle">Tap These Four, In Order.</h3>
+          <div class="code" id="eduCode" aria-live="polite">
+            <div class="code__tile is-empty"></div><div class="code__tile is-empty"></div><div class="code__tile is-empty"></div><div class="code__tile is-empty"></div>
+          </div>
+          <p class="ecard__note" id="eduNote">Fetching today's join code…</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Rules -->
+    <section class="rules" id="rules" aria-labelledby="rulesTitle">
+      <h2 class="h-section reveal" id="rulesTitle">One Rule.<br>Everything Else Is Fair.</h2>
+      <ol class="rules__row">
+        <li class="rcard rcard--rule reveal"><span class="rcard__n">01</span><h3 class="h-tab">No Cheats</h3><p>X-ray, kill aura, fly hacks, dupes. Get caught and you're gone. Performance mods are fine.</p></li>
+        <li class="rcard reveal"><span class="rcard__ok">Allowed</span><h3 class="h-tab">Grief &amp; Raid</h3><p>Nothing is protected. If you want it safe, hide it or defend it.</p></li>
+        <li class="rcard reveal"><span class="rcard__ok">Allowed</span><h3 class="h-tab">Steal &amp; Betray</h3><p>Chests, hearts, alliances. Trust is a choice you make.</p></li>
+        <li class="rcard reveal"><span class="rcard__ok">Allowed</span><h3 class="h-tab">Traps &amp; Wars</h3><p>Ambush, siege, send a hundred bots at someone's base. It's all part of the game.</p></li>
+      </ol>
+    </section>
+
+    <!-- 7. Modular ending -->
+    <footer class="end halftone-bg">
+      <div class="end__grid">
+        <div class="end__card reveal">
+          <span class="end__word">STRAY</span>
+          <p class="h-compact">Your Hearts Are Waiting.<br>The World Is Already On.</p>
+          <button class="btn btn--orange" data-copy="stray.ddns.net:4449">Copy stray.ddns.net:4449</button>
+        </div>
+        <div class="end__stack">
+          <div class="discs reveal">
+            <a class="disc" href="#world" aria-label="The world"><svg viewBox="0 0 24 24"><path d="M12 3 21 8v8l-9 5-9-5V8z" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a class="disc" href="#join" aria-label="Join"><svg viewBox="0 0 24 24"><path d="M5 12h12M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+            <a class="disc" href="#rules" aria-label="Rules"><svg viewBox="0 0 24 24"><path d="M6 6h12M6 12h12M6 18h8" stroke="currentColor" stroke-width="2.4"/></svg></a>
+            <button class="disc" data-copy="stray.ddns.net:4449" aria-label="Copy address"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a1 1 0 0 1 1-1h9" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+            <a class="disc" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+          </div>
+          <div class="util reveal">
+            <div class="util__staff">
+              <span><b class="rk rk--owner">OWNER</b> Mint</span>
+              <span><b class="rk rk--admin">Admin</b> Tony</span>
+            </div>
+            <hr>
+            <div class="util__row"><span>© 2026 stray</span><span>Not affiliated with Mojang or Microsoft</span></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
