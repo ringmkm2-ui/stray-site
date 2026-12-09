@@ -169,7 +169,7 @@ const STOPS = [
   { jp: '心臓', ro: 'Lifesteal', reg: 'Every fight', bg: '#ece1cc', bar: '#c8102e', ink: '#231f1c', title: 'Hearts',
     body: 'A kill moves a heart from them to you. Die and one goes the other way.', tags: ['+1 per kill', '−1 per death'], items: ['heart', 'golden_apple', 'totem_of_undying'] },
   { jp: '軍隊', ro: 'The army', reg: 'One command', bg: '#2b2a8c', bar: '#ff7ab8', ink: '#f7f3ff', title: 'The army',
-    body: 'Bots that follow you, wear your armour and attack whatever you look at. Bring thirty. Bring a hundred.', tags: ['/function army:spawn_n', '{count:30}'], heads: ['tony', 'ringgo', 'go55', 'kouh', 'at', 'lingoeigo1'] },
+    body: 'Bots that follow you, wear your armour and attack whatever you look at. Bring thirty. Bring a hundred.', tags: ['/function army:spawn_n', '{count:30}'], heads: ['tony', 'ringgo', 'go55', 'kouh', 'at'] },
 ];
 const STOPS_JA = [
   { reg: 'ワールド', title: '溶岩塔', body: '丸石の外側だけ残して荒らされ、21,450 ブロック分の溶岩を流し込まれた塔。いまも Y139 の高さで立っている。', tags: ['719 139 420', '丸石 48,958', '黒曜石 558'] },
