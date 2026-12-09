@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 1320 577" width="1320" height="577" role="img" aria-label="STRAY SMP">
+  <title>STRAY SMP</title>
+  <defs>
+    <linearGradient id="g-top" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="260">
+      <stop offset="0" stop-color="#ffc2f6"/>
+      <stop offset=".46" stop-color="#e63cd4"/>
+      <stop offset="1" stop-color="#991292"/>
+    </linearGradient>
+    <linearGradient id="g-bot" gradientUnits="userSpaceOnUse" x1="0" y1="304" x2="0" y2="504">
+      <stop offset="0" stop-color="#ffc2f6"/>
+      <stop offset=".46" stop-color="#e63cd4"/>
+      <stop offset="1" stop-color="#991292"/>
+    </linearGradient>
+    <path id="top" d="M0.0 0.0L208.0 0.0L208.0 52.0L52.0 52.0L52.0 104.0L208.0 104.0L208.0 260.0L0.0 260.0L0.0 208.0L156.0 208.0L156.0 156.0L0.0 156.0ZM260.0 0.0L468.0 0.0L468.0 52.0L390.0 52.0L390.0 260.0L338.0 260.0L338.0 52.0L260.0 52.0ZM520.0 0.0L728.0 0.0L728.0 156.0L676.0 156.0L676.0 208.0L624.0 208.0L624.0 156.0L572.0 156.0L572.0 260.0L520.0 260.0ZM572.0 52.0L572.0 104.0L676.0 104.0L676.0 52.0ZM676.0 208.0L728.0 208.0L728.0 260.0L676.0 260.0ZM806.0 0.0L962.0 0.0L962.0 52.0L988.0 52.0L988.0 260.0L936.0 260.0L936.0 156.0L832.0 156.0L832.0 260.0L780.0 260.0L780.0 52.0L806.0 52.0ZM832.0 52.0L832.0 104.0L936.0 104.0L936.0 52.0ZM1040.0 0.0L1092.0 0.0L1092.0 52.0L1118.0 52.0L1118.0 104.0L1170.0 104.0L1170.0 52.0L1196.0 52.0L1196.0 0.0L1248.0 0.0L1248.0 52.0L1222.0 52.0L1222.0 104.0L1196.0 104.0L1196.0 156.0L1170.0 156.0L1170.0 260.0L1118.0 260.0L1118.0 156.0L1092.0 156.0L1092.0 104.0L1066.0 104.0L1066.0 52.0L1040.0 52.0Z"/>
+    <path id="bot" d="M324.0 304.0L484.0 304.0L484.0 344.0L364.0 344.0L364.0 384.0L484.0 384.0L484.0 504.0L324.0 504.0L324.0 464.0L444.0 464.0L444.0 424.0L324.0 424.0ZM524.0 304.0L564.0 304.0L564.0 344.0L604.0 344.0L604.0 384.0L644.0 384.0L644.0 344.0L684.0 344.0L684.0 304.0L724.0 304.0L724.0 504.0L684.0 504.0L684.0 384.0L664.0 384.0L664.0 424.0L644.0 424.0L644.0 464.0L604.0 464.0L604.0 424.0L584.0 424.0L584.0 384.0L564.0 384.0L564.0 504.0L524.0 504.0ZM764.0 304.0L924.0 304.0L924.0 424.0L804.0 424.0L804.0 504.0L764.0 504.0ZM804.0 344.0L804.0 384.0L884.0 384.0L884.0 344.0Z"/>
+    <clipPath id="clip-top"><use href="#top"/></clipPath>
+    <clipPath id="clip-bot"><use href="#bot"/></clipPath>
+    <clipPath id="clip-top-dr"><use href="#top" transform="translate(7.8 7.8)"/></clipPath>
+    <clipPath id="clip-top-ul"><use href="#top" transform="translate(-7.8 -7.8)"/></clipPath>
+    <clipPath id="clip-bot-dr"><use href="#bot" transform="translate(6.0 6.0)"/></clipPath>
+    <clipPath id="clip-bot-ul"><use href="#bot" transform="translate(-6.0 -6.0)"/></clipPath>
+  </defs>
+
+  <g>
+    <use href="#bot" transform="translate(25.2 33.6)"
+                  fill="#2b0529" stroke="#070607" stroke-width="8.8" stroke-linejoin="miter"/><use href="#bot" transform="translate(25.20 33.60)" fill="#2b0529"/><use href="#bot" transform="translate(24.46 32.61)" fill="#2b0529"/><use href="#bot" transform="translate(23.72 31.62)" fill="#2b0529"/><use href="#bot" transform="translate(22.98 30.64)" fill="#2b0529"/><use href="#bot" transform="translate(22.24 29.65)" fill="#2b0529"/><use href="#bot" transform="translate(21.49 28.66)" fill="#2b0529"/><use href="#bot" transform="translate(20.75 27.67)" fill="#2b0529"/><use href="#bot" transform="translate(20.01 26.68)" fill="#2b0529"/><use href="#bot" transform="translate(19.27 25.69)" fill="#2b0529"/><use href="#bot" transform="translate(18.53 24.71)" fill="#2b0529"/><use href="#bot" transform="translate(17.79 23.72)" fill="#2b0529"/><use href="#bot" transform="translate(17.05 22.73)" fill="#2b0529"/><use href="#bot" transform="translate(16.31 21.74)" fill="#2b0529"/><use href="#bot" transform="translate(15.56 20.75)" fill="#2b0529"/><use href="#bot" transform="translate(14.82 19.76)" fill="#2b0529"/><use href="#bot" transform="translate(14.08 18.78)" fill="#2b0529"/><use href="#bot" transform="translate(13.34 17.79)" fill="#2b0529"/><use href="#bot" transform="translate(12.60 16.80)" fill="#4e0b4a"/><use href="#bot" transform="translate(11.86 15.81)" fill="#4e0b4a"/><use href="#bot" transform="translate(11.12 14.82)" fill="#4e0b4a"/><use href="#bot" transform="translate(10.38 13.84)" fill="#4e0b4a"/><use href="#bot" transform="translate(9.64 12.85)" fill="#4e0b4a"/><use href="#bot" transform="translate(8.89 11.86)" fill="#4e0b4a"/><use href="#bot" transform="translate(8.15 10.87)" fill="#4e0b4a"/><use href="#bot" transform="translate(7.41 9.88)" fill="#4e0b4a"/><use href="#bot" transform="translate(6.67 8.89)" fill="#4e0b4a"/><use href="#bot" transform="translate(5.93 7.91)" fill="#4e0b4a"/><use href="#bot" transform="translate(5.19 6.92)" fill="#4e0b4a"/><use href="#bot" transform="translate(4.45 5.93)" fill="#4e0b4a"/><use href="#bot" transform="translate(3.71 4.94)" fill="#4e0b4a"/><use href="#bot" transform="translate(2.96 3.95)" fill="#4e0b4a"/><use href="#bot" transform="translate(2.22 2.96)" fill="#4e0b4a"/><use href="#bot" transform="translate(1.48 1.98)" fill="#4e0b4a"/><use href="#bot" transform="translate(0.74 0.99)" fill="#4e0b4a"/>
+    <use href="#top" transform="translate(32.8 43.7)"
+                  fill="#2b0529" stroke="#070607" stroke-width="11.4" stroke-linejoin="miter"/><use href="#top" transform="translate(32.76 43.68)" fill="#2b0529"/><use href="#top" transform="translate(31.80 42.40)" fill="#2b0529"/><use href="#top" transform="translate(30.83 41.11)" fill="#2b0529"/><use href="#top" transform="translate(29.87 39.83)" fill="#2b0529"/><use href="#top" transform="translate(28.91 38.54)" fill="#2b0529"/><use href="#top" transform="translate(27.94 37.26)" fill="#2b0529"/><use href="#top" transform="translate(26.98 35.97)" fill="#2b0529"/><use href="#top" transform="translate(26.02 34.69)" fill="#2b0529"/><use href="#top" transform="translate(25.05 33.40)" fill="#2b0529"/><use href="#top" transform="translate(24.09 32.12)" fill="#2b0529"/><use href="#top" transform="translate(23.12 30.83)" fill="#2b0529"/><use href="#top" transform="translate(22.16 29.55)" fill="#2b0529"/><use href="#top" transform="translate(21.20 28.26)" fill="#2b0529"/><use href="#top" transform="translate(20.23 26.98)" fill="#2b0529"/><use href="#top" transform="translate(19.27 25.69)" fill="#2b0529"/><use href="#top" transform="translate(18.31 24.41)" fill="#2b0529"/><use href="#top" transform="translate(17.34 23.12)" fill="#2b0529"/><use href="#top" transform="translate(16.38 21.84)" fill="#4e0b4a"/><use href="#top" transform="translate(15.42 20.56)" fill="#4e0b4a"/><use href="#top" transform="translate(14.45 19.27)" fill="#4e0b4a"/><use href="#top" transform="translate(13.49 17.99)" fill="#4e0b4a"/><use href="#top" transform="translate(12.53 16.70)" fill="#4e0b4a"/><use href="#top" transform="translate(11.56 15.42)" fill="#4e0b4a"/><use href="#top" transform="translate(10.60 14.13)" fill="#4e0b4a"/><use href="#top" transform="translate(9.64 12.85)" fill="#4e0b4a"/><use href="#top" transform="translate(8.67 11.56)" fill="#4e0b4a"/><use href="#top" transform="translate(7.71 10.28)" fill="#4e0b4a"/><use href="#top" transform="translate(6.74 8.99)" fill="#4e0b4a"/><use href="#top" transform="translate(5.78 7.71)" fill="#4e0b4a"/><use href="#top" transform="translate(4.82 6.42)" fill="#4e0b4a"/><use href="#top" transform="translate(3.85 5.14)" fill="#4e0b4a"/><use href="#top" transform="translate(2.89 3.85)" fill="#4e0b4a"/><use href="#top" transform="translate(1.93 2.57)" fill="#4e0b4a"/><use href="#top" transform="translate(0.96 1.28)" fill="#4e0b4a"/>
+    
+    <g>
+      <use href="#top" fill="none" stroke="#070607" stroke-width="11.4" stroke-linejoin="miter"/>
+      <g clip-path="url(#clip-top)">
+        <rect x="-20" y="-20" width="1320" height="577" fill="#ffe8fc"/>
+        <g clip-path="url(#clip-top-dr)">
+          <rect x="-20" y="-20" width="1320" height="577" fill="#991292"/>
+          <g clip-path="url(#clip-top-ul)">
+            <rect x="-20" y="-20" width="1320" height="577" fill="url(#g-top)"/>
+            <g transform="rotate(-27 0 0)">
+              <rect x="-1248" y="16" width="3744" height="26.0" fill="#fff" opacity=".30"/>
+              <rect x="-1248" y="57" width="3744" height="11.7" fill="#fff" opacity=".22"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    
+    <g>
+      <use href="#bot" fill="none" stroke="#070607" stroke-width="8.8" stroke-linejoin="miter"/>
+      <g clip-path="url(#clip-bot)">
+        <rect x="-20" y="-20" width="1320" height="577" fill="#ffe8fc"/>
+        <g clip-path="url(#clip-bot-dr)">
+          <rect x="-20" y="-20" width="1320" height="577" fill="#991292"/>
+          <g clip-path="url(#clip-bot-ul)">
+            <rect x="-20" y="-20" width="1320" height="577" fill="url(#g-bot)"/>
+            <g transform="rotate(-27 324 304)">
+              <rect x="-276" y="316" width="1800" height="20.0" fill="#fff" opacity=".30"/>
+              <rect x="-276" y="348" width="1800" height="9.0" fill="#fff" opacity=".22"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
